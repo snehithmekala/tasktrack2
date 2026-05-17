@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Time Table App</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="container">
+
+    <h1>⏱️ My Time Table App</h1>
+    <button id="profileBtn">Profile</button>
+
+    <!-- Task Input -->
+    <h2>Add Task</h2>
+ <input id="taskInput" type="text" placeholder="Enter task">
+<input id="timeInput" type="time">
+<button id="addBtn">Add Task</button>
+
+    <!-- Task List -->
+    <h2>Today's Tasks</h2>
+    <ul id="taskList">
+    </ul>
+
+    <!-- Progress -->
+    <h2>Progress</h2>
+    <p id="progressText">Completed: 0/0</p>
+
+    <!-- Reward -->
+    <h2>Reward</h2>
+    <p id="rewardText">No reward yet 😅</p>
+
+<script>
+
+document.getElementById("profileBtn").addEventListener("click", function() {
+
+    window.location.href = "Profile.html";
+
+});
+
+</script>
+<script src="script.js"></script>
+</div>
+</body>
+</html>
